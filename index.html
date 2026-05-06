@@ -1,0 +1,1790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Construction Capability Assessment</title>
+
+<!-- ✅ Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1c2d;
+  color: #ffffff;
+}
+header {
+  padding: 20px;
+  background: #081624;
+  border-bottom: 2px solid #f0c64a;
+}
+.hidden { display: none; }
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  padding: 20px;
+}
+.tab {
+  background: #15283f;
+  padding: 12px;
+  text-align: center;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.tab.active {
+  background: #f0c64a;
+  color: #000;
+  font-weight: bold;
+}
+
+.content {
+  padding: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.question {
+  background: #142c45;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.row { margin-top: 10px; }
+.label.future { color: #6ee7b7; }
+.label.present { color: #f0c64a; }
+.label.importance { color: #94a3b8; }
+
+.options label { margin-right: 10px; }
+.options.vertical label { display: block; margin-top: 5px; }
+
+textarea {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.nav-btn {
+  background: #f0c64a;
+  color: #000;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <strong>CONSTRUCTION CAPABILITY ASSESSMENT</strong><br>
+  <small>Digital Construction Maturity Assessment</small>
+</header>
+
+<!-- ================= TABS ================= -->
+<div class="tabs">
+  <div class="tab active" onclick="showDomain(0)">Strategic Planning</div>
+  <div class="tab" onclick="showDomain(1)">Planning & Portfolio</div>
+  <div class="tab" onclick="showDomain(2)">Feasibility & Scheduling</div>
+  <div class="tab" onclick="showDomain(3)">Engineering & Procurement</div>
+  <div class="tab" onclick="showDomain(4)">Construction</div>
+  <div class="tab" onclick="showDomain(5)">Commission & Handover</div>
+  <div class="tab" onclick="showDomain(6)">Operate & Maintain</div>
+  <div class="tab" onclick="showDomain(7)">Decommissioning</div>
+  <div class="tab" onclick="showDomain(8)">Digital & Data Enablement</div>
+  <div class="tab" onclick="showDomain(9)">Talent & Capability</div>
+</div>
+
+<!-- ================= ASSESSMENT ================= -->
+<div class="content" id="assessment">
+
+<!-- ================================================================= -->
+<!-- LEVEL 1 START -->
+<div class="domain">
+
+  <!-- 1.QUESTION START -->
+  <div class="question">
+    <b>1.We define a capital investment strategy aligned to asset performance and regulatory objectives. (A documented strategy links investment decisions to asset reliability, compliance requirements and long term performance outcomes.) 
+    </b>
+
+    <div class="row">
+      <div class="label future">Future target</div>
+      <div class="options">
+        <label><input type="radio" name="l1_f">1</label>
+        <label><input type="radio" name="l1_f">2</label>
+        <label><input type="radio" name="l1_f">3</label>
+        <label><input type="radio" name="l1_f">4</label>
+        <label><input type="radio" name="l1_f">5</label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="label present">Present state</div>
+      <div class="options">
+        <label><input type="radio" name="l1_p">1</label>
+        <label><input type="radio" name="l1_p">2</label>
+        <label><input type="radio" name="l1_p">3</label>
+        <label><input type="radio" name="l1_p">4</label>
+        <label><input type="radio" name="l1_p">5</label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="label importance">Importance</div>
+      <div class="options vertical">
+        <label><input type="radio" name="l1_i">Not at all important</label>
+        <label><input type="radio" name="l1_i">Slightly important</label>
+        <label><input type="radio" name="l1_i">Important</label>
+        <label><input type="radio" name="l1_i">Fairly important</label>
+        <label><input type="radio" name="l1_i">Very important</label>
+      </div>
+    </div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 1.QUESTION END -->
+<!-- 2.QUESTION START -->
+  <div class="question">
+    <b>2.We prioritise the portfolio using data, risk and value based criteria. (Projects are selected and ranked using consistent metrics such as risk exposure, return on investment and strategic importance.) 
+    </b>
+
+    <div class="row">
+      <div class="label future">Future target</div>
+      <div class="options">
+        <label><input type="radio" name="l1_f">1</label>
+        <label><input type="radio" name="l1_f">2</label>
+        <label><input type="radio" name="l1_f">3</label>
+        <label><input type="radio" name="l1_f">4</label>
+        <label><input type="radio" name="l1_f">5</label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="label present">Present state</div>
+      <div class="options">
+        <label><input type="radio" name="l1_p">1</label>
+        <label><input type="radio" name="l1_p">2</label>
+        <label><input type="radio" name="l1_p">3</label>
+        <label><input type="radio" name="l1_p">4</label>
+        <label><input type="radio" name="l1_p">5</label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="label importance">Importance</div>
+      <div class="options vertical">
+        <label><input type="radio" name="l1_i">Not at all important</label>
+        <label><input type="radio" name="l1_i">Slightly important</label>
+        <label><input type="radio" name="l1_i">Important</label>
+        <label><input type="radio" name="l1_i">Fairly important</label>
+        <label><input type="radio" name="l1_i">Very important</label>
+      </div>
+    </div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 2.QUESTION END -->
+<!-- 3.QUESTION START -->
+  <div class="question">
+    <b>3.We apply scenario modelling to inform investment decisions. (Different investment and delivery options are tested to understand impact on cost, risk and outcomes.) 
+    </b>
+
+    <div class="row">
+      <div class="label future">Future target</div>
+      <div class="options">
+        <label><input type="radio" name="l1_f">1</label>
+        <label><input type="radio" name="l1_f">2</label>
+        <label><input type="radio" name="l1_f">3</label>
+        <label><input type="radio" name="l1_f">4</label>
+        <label><input type="radio" name="l1_f">5</label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="label present">Present state</div>
+      <div class="options">
+        <label><input type="radio" name="l1_p">1</label>
+        <label><input type="radio" name="l1_p">2</label>
+        <label><input type="radio" name="l1_p">3</label>
+        <label><input type="radio" name="l1_p">4</label>
+        <label><input type="radio" name="l1_p">5</label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="label importance">Importance</div>
+      <div class="options vertical">
+        <label><input type="radio" name="l1_i">Not at all important</label>
+        <label><input type="radio" name="l1_i">Slightly important</label>
+        <label><input type="radio" name="l1_i">Important</label>
+        <label><input type="radio" name="l1_i">Fairly important</label>
+        <label><input type="radio" name="l1_i">Very important</label>
+      </div>
+    </div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 3.QUESTION END -->
+<!-- 4.QUESTION START -->
+  <div class="question">
+    <b>4.We embed sustainability and carbon considerations within strategic planning. (Environmental impact and carbon reduction targets are included in investment decisions.)
+    </b>
+
+    <div class="row">
+      <div class="label future">Future target</div>
+      <div class="options">
+        <label><input type="radio" name="l1_f">1</label>
+        <label><input type="radio" name="l1_f">2</label>
+        <label><input type="radio" name="l1_f">3</label>
+        <label><input type="radio" name="l1_f">4</label>
+        <label><input type="radio" name="l1_f">5</label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="label present">Present state</div>
+      <div class="options">
+        <label><input type="radio" name="l1_p">1</label>
+        <label><input type="radio" name="l1_p">2</label>
+        <label><input type="radio" name="l1_p">3</label>
+        <label><input type="radio" name="l1_p">4</label>
+        <label><input type="radio" name="l1_p">5</label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="label importance">Importance</div>
+      <div class="options vertical">
+        <label><input type="radio" name="l1_i">Not at all important</label>
+        <label><input type="radio" name="l1_i">Slightly important</label>
+        <label><input type="radio" name="l1_i">Important</label>
+        <label><input type="radio" name="l1_i">Fairly important</label>
+        <label><input type="radio" name="l1_i">Very important</label>
+      </div>
+    </div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 4.QUESTION END -->
+<!-- 5.QUESTION START -->
+  <div class="question">
+    <b>5.We integrate digital strategy with construction and operational objectives. (Digital initiatives are aligned to business outcomes and delivery performance rather than operating independently.)
+    </b>
+
+    <div class="row">
+      <div class="label future">Future target</div>
+      <div class="options">
+        <label><input type="radio" name="l1_f">1</label>
+        <label><input type="radio" name="l1_f">2</label>
+        <label><input type="radio" name="l1_f">3</label>
+        <label><input type="radio" name="l1_f">4</label>
+        <label><input type="radio" name="l1_f">5</label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="label present">Present state</div>
+      <div class="options">
+        <label><input type="radio" name="l1_p">1</label>
+        <label><input type="radio" name="l1_p">2</label>
+        <label><input type="radio" name="l1_p">3</label>
+        <label><input type="radio" name="l1_p">4</label>
+        <label><input type="radio" name="l1_p">5</label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="label importance">Importance</div>
+      <div class="options vertical">
+        <label><input type="radio" name="l1_i">Not at all important</label>
+        <label><input type="radio" name="l1_i">Slightly important</label>
+        <label><input type="radio" name="l1_i">Important</label>
+        <label><input type="radio" name="l1_i">Fairly important</label>
+        <label><input type="radio" name="l1_i">Very important</label>
+      </div>
+    </div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 5.QUESTION END -->
+<!-- 6.QUESTION START -->
+  <div class="question">
+    <b>6.We define and govern an enterprise data strategy. (Data is structured, owned and managed consistently to support decision making and performance tracking.)
+    </b>
+
+    <div class="row">
+      <div class="label future">Future target</div>
+      <div class="options">
+        <label><input type="radio" name="l1_f">1</label>
+        <label><input type="radio" name="l1_f">2</label>
+        <label><input type="radio" name="l1_f">3</label>
+        <label><input type="radio" name="l1_f">4</label>
+        <label><input type="radio" name="l1_f">5</label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="label present">Present state</div>
+      <div class="options">
+        <label><input type="radio" name="l1_p">1</label>
+        <label><input type="radio" name="l1_p">2</label>
+        <label><input type="radio" name="l1_p">3</label>
+        <label><input type="radio" name="l1_p">4</label>
+        <label><input type="radio" name="l1_p">5</label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="label importance">Importance</div>
+      <div class="options vertical">
+        <label><input type="radio" name="l1_i">Not at all important</label>
+        <label><input type="radio" name="l1_i">Slightly important</label>
+        <label><input type="radio" name="l1_i">Important</label>
+        <label><input type="radio" name="l1_i">Fairly important</label>
+        <label><input type="radio" name="l1_i">Very important</label>
+      </div>
+    </div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 6.QUESTION END -->
+<!-- 7.QUESTION START -->
+  <div class="question">
+    <b>7.We align workforce strategy with future capability needs including automation and digital skills. (Workforce planning reflects future roles, skills and capacity required for digital delivery models.) 
+    </b>
+
+    <div class="row">
+      <div class="label future">Future target</div>
+      <div class="options">
+        <label><input type="radio" name="l1_f">1</label>
+        <label><input type="radio" name="l1_f">2</label>
+        <label><input type="radio" name="l1_f">3</label>
+        <label><input type="radio" name="l1_f">4</label>
+        <label><input type="radio" name="l1_f">5</label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="label present">Present state</div>
+      <div class="options">
+        <label><input type="radio" name="l1_p">1</label>
+        <label><input type="radio" name="l1_p">2</label>
+        <label><input type="radio" name="l1_p">3</label>
+        <label><input type="radio" name="l1_p">4</label>
+        <label><input type="radio" name="l1_p">5</label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="label importance">Importance</div>
+      <div class="options vertical">
+        <label><input type="radio" name="l1_i">Not at all important</label>
+        <label><input type="radio" name="l1_i">Slightly important</label>
+        <label><input type="radio" name="l1_i">Important</label>
+        <label><input type="radio" name="l1_i">Fairly important</label>
+        <label><input type="radio" name="l1_i">Very important</label>
+      </div>
+    </div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 7.QUESTION END -->
+<!-- 8.QUESTION START -->
+  <div class="question">
+    <b>8.We operate governance structures that enable timely and effective decision making. (Clear decision forums, roles and escalation paths are in place to avoid delays and misalignment.) 
+    </b>
+
+    <div class="row">
+      <div class="label future">Future target</div>
+      <div class="options">
+        <label><input type="radio" name="l1_f">1</label>
+        <label><input type="radio" name="l1_f">2</label>
+        <label><input type="radio" name="l1_f">3</label>
+        <label><input type="radio" name="l1_f">4</label>
+        <label><input type="radio" name="l1_f">5</label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="label present">Present state</div>
+      <div class="options">
+        <label><input type="radio" name="l1_p">1</label>
+        <label><input type="radio" name="l1_p">2</label>
+        <label><input type="radio" name="l1_p">3</label>
+        <label><input type="radio" name="l1_p">4</label>
+        <label><input type="radio" name="l1_p">5</label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="label importance">Importance</div>
+      <div class="options vertical">
+        <label><input type="radio" name="l1_i">Not at all important</label>
+        <label><input type="radio" name="l1_i">Slightly important</label>
+        <label><input type="radio" name="l1_i">Important</label>
+        <label><input type="radio" name="l1_i">Fairly important</label>
+        <label><input type="radio" name="l1_i">Very important</label>
+      </div>
+    </div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 8.QUESTION END -->
+
+
+  <button class="nav-btn" onclick="showDomain(1)">Next Level</button>
+</div>
+<!-- LEVEL 1 END -->
+
+<!-- ================================================================= -->
+<!-- LEVEL 2 START -->
+<div class="domain hidden">
+  <!-- 1.QUESTION START -->
+  <div class="question">
+    <b>1.We manage the portfolio centrally with full visibility across all projects. (A single, integrated view exists across all programmes with consistent reporting and oversight.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 1.QUESTION END -->
+<!-- 2.QUESTION START -->
+  <div class="question">
+    <b>2.We dynamically prioritise the portfolio based on value and risk. (Priorities are regularly reviewed and adjusted based on performance, risk and changing conditions.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 2.QUESTION END -->
+<!-- 3.QUESTION START -->
+  <div class="question">
+    <b>3.We integrate planning across programmes (Plans are coordinated across engineering, supply chain and construction to avoid conflicts and duplication.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 3.QUESTION END -->
+<!-- 4.QUESTION START -->
+  <div class="question">
+    <b>4.We use data driven forecasting to inform delivery outcomes. (Forecasts are based on historical and current performance data.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 4.QUESTION END -->
+<!-- 5.QUESTION START -->
+  <div class="question">
+    <b>5.We align portfolio plans with supply chain capacity and constraints. (Plans reflect realistic supplier capability, manufacturing readiness and material availability.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 5.QUESTION END -->
+<!-- 6.QUESTION START -->
+  <div class="question">
+    <b>6.We use digital tools to enable end to end portfolio transparency and control. (Systems provide visibility of status, risks and performance across all projects.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 6.QUESTION END -->
+
+  <button class="nav-btn" onclick="showDomain(2)">Next Level</button>
+</div>
+<!-- LEVEL 2 END -->
+
+<!-- ================================================================= -->
+<!-- LEVEL 3 START -->
+<div class="domain hidden">
+  <!-- 1.QUESTION START -->
+  <div class="question">
+    <b>1.We support feasibility assessments using structured data and digital models. (Early stage decisions are informed by data, simulations or digital models rather than assumptions.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 1.QUESTION END -->
+<!-- 2.QUESTION START -->
+  <div class="question">
+    <b>2.We integrate cost, schedule and risk within planning processes. (All three dimensions are considered together including total cost of ownership.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 2.QUESTION END -->
+<!-- 3.QUESTION START -->
+  <div class="question">
+    <b>3.We update schedules based on actual progress and site data. (Schedules reflect real site conditions and verified progress updates.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 3.QUESTION END -->
+<!-- 4.QUESTION START -->
+  <div class="question">
+    <b>4.We use predictive techniques to identify and mitigate delays. (Analytics are used to anticipate risks before they impact delivery.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 4.QUESTION END -->
+<!-- 5.QUESTION START -->
+  <div class="question">
+    <b>5.We embed scenario planning within scheduling activities. (Alternative sequencing and delivery strategies are tested to improve outcomes.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 5.QUESTION END -->
+<!-- 6.QUESTION START -->
+  <div class="question">
+    <b>6.We coordinate across disciplines during early planning phases. (Engineering, procurement and construction inputs are aligned early to avoid downstream issues.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 6.QUESTION END -->
+<!-- 7.QUESTION START -->
+  <div class="question">
+    <b>7.We use digital models to validate feasibility assumptions. (Models are used to ensure outputs are complete and fit for downstream stages.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 7.QUESTION END -->
+<!-- 8.QUESTION START -->
+  <div class="question">
+    <b>8.We reflect supply chain constraints within schedules. (Schedules consider production capacity, logistics and supplier availability.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 8.QUESTION END -->
+
+
+  <button class="nav-btn" onclick="showDomain(3)">Next Level</button>
+</div>
+<!-- LEVEL 3 END -->
+
+<!-- ================================================================= -->
+<!-- LEVEL 4 START -->
+<div class="domain hidden">
+    <!-- 1.QUESTION START -->
+  <div class="question">
+    <b>1.We integrate engineering processes across disciplines and systems. (Design activities are coordinated across teams using shared platforms.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 1.QUESTION END -->
+<!-- 2.QUESTION START -->
+  <div class="question">
+    <b>2.We define, govern and reuse design standards across projects. (Standard designs and specifications are used to improve consistency and efficiency.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 2.QUESTION END -->
+<!-- 3.QUESTION START -->
+  <div class="question">
+    <b>3.We share digital design models across all stakeholders. (Design information is accessible across engineering, supply chain and construction teams.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 3.QUESTION END -->
+<!-- 4.QUESTION START -->
+  <div class="question">
+    <b>4.We align procurement activities with engineering and delivery schedules. (Purchasing decisions are coordinated with design and construction timelines.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 4.QUESTION END -->
+<!-- 5.QUESTION START -->
+  <div class="question">
+    <b>5.We standardise and automate approval and change processes where appropriate. (Workflows for approvals and changes are consistent and digitised.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 5.QUESTION END -->
+<!-- 6.QUESTION START -->
+  <div class="question">
+    <b>6.We use advanced tools to support design optimisation. (Technology is used to improve design quality, efficiency and constructability.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 6.QUESTION END -->
+<!-- 7.QUESTION START -->
+  <div class="question">
+    <b>7.We ensure full traceability of materials and components across the lifecycle. (Materials can be tracked from procurement through installation to operations.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 7.QUESTION END -->
+<!-- 8.QUESTION START -->
+  <div class="question">
+    <b>8.We engage suppliers early within the design process. (Suppliers contribute to design decisions to ensure manufacturability and delivery readiness.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 8.QUESTION END -->
+<!-- 9.QUESTION START -->
+  <div class="question">
+    <b>9.We use a common data environment for all engineering and procurement data. (All data is stored and managed in a shared platform accessible to relevant stakeholders.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 9.QUESTION END -->
+  <button class="nav-btn" onclick="showDomain(4)">Next Level</button>
+</div>
+<!-- LEVEL 4 END -->
+
+<!-- ================================================================= -->
+<!-- LEVEL 5 START -->
+<div class="domain hidden">
+  <!-- 1.QUESTION START -->
+  <div class="question">
+    <b>1.We manage commercial and contracting processes through Oracle Unifier or Autodesk Consutruction Cloud or similar system. (Contracts, change orders, payment applications and cost controls are managed within Unifier or system to provide real time visibility, standardisation and auditability across all projects.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 1.QUESTION END -->
+<!-- 2.QUESTION START -->
+  <div class="question">
+    <b>2.We integrate planning between site teams and central functions. (Site execution is aligned with engineering outputs and supply chain inputs.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 2.QUESTION END -->
+<!-- 3.QUESTION START -->
+  <div class="question">
+    <b>3.We apply automation to repetitive and high volume construction activities. (Automation is used to improve efficiency, consistency and safety.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 3.QUESTION END -->
+<!-- 4.QUESTION START -->
+  <div class="question">
+    <b>4.We manage health and safety using data and predictive insights. (Safety risks are identified and mitigated using data driven approaches.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 4.QUESTION END -->
+<!-- 5.QUESTION START -->
+  <div class="question">
+    <b>5.We measure and optimise workforce productivity. (Performance is tracked based on throughput and efficiency rather than activity reporting.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 5.QUESTION END -->
+<!-- 6.QUESTION START -->
+  <div class="question">
+    <b>6.We digitise and standardise compliance and permit processes. (Permits and compliance activities are managed through consistent digital workflows.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 6.QUESTION END -->
+<!-- 7.QUESTION START -->
+  <div class="question">
+    <b>7.We monitor site conditions and progress using connected technologies. (Sensors and devices provide real time updates from site.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 7.QUESTION END -->
+<!-- 8.QUESTION START -->
+  <div class="question">
+    <b>8.We enable structured and data driven collaboration between stakeholders. (Teams and partners share information and coordinate through digital platforms.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 8.QUESTION END -->
+  <button class="nav-btn" onclick="showDomain(5)">Next Level</button>
+</div>
+<!-- LEVEL 5 END -->
+
+<!-- ================================================================= -->
+<!-- LEVEL 6 START -->
+<div class="domain hidden">
+  <!-- 1.QUESTION START -->
+  <div class="question">
+    <b>1.We standardise and digitise commissioning processes. (Commissioning follows consistent processes supported by digital tools.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 1.QUESTION END -->
+<!-- 2.QUESTION START -->
+  <div class="question">
+    <b>2.We maintain complete and integrated documentation across systems. (All documentation is accurate, consistent and accessible.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 2.QUESTION END -->
+<!-- 3.QUESTION START -->
+  <div class="question">
+    <b>3.We track, manage and resolve issues during commissioning. (Issues are logged, tracked and resolved systematically before handover.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 3.QUESTION END -->
+<!-- 4.QUESTION START -->
+  <div class="question">
+    <b>4.We hand over asset data in a structured and usable digital format. (Operations teams receive complete, accurate and usable asset data.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 4.QUESTION END -->
+<!-- 5.QUESTION START -->
+  <div class="question">
+    <b>5.We align delivery and operations teams early in the lifecycle. (Operational readiness is built during construction using a ‘with the end in mind’ approach.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 5.QUESTION END -->
+<!-- 6.QUESTION START -->
+  <div class="question">
+    <b>6.We minimise rework through structured validation processes. (Quality checks are performed throughout delivery to ensure outputs are fit for purpose.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 6.QUESTION END -->
+<!-- 7.QUESTION START -->
+  <div class="question">
+    <b>7.We update digital models to reflect as built asset condition. (Digital representations are updated to match actual constructed assets.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 7.QUESTION END -->
+<!-- 8.QUESTION START -->
+  <div class="question">
+    <b>8.We define clear roles, responsibilities and governance for handover. (Accountability is clearly defined across teams during transition to operations.)
+    </b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l2_f">1</label>
+      <label><input type="radio" name="l2_f">2</label>
+      <label><input type="radio" name="l2_f">3</label>
+      <label><input type="radio" name="l2_f">4</label>
+      <label><input type="radio" name="l2_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l2_p">1</label>
+      <label><input type="radio" name="l2_p">2</label>
+      <label><input type="radio" name="l2_p">3</label>
+      <label><input type="radio" name="l2_p">4</label>
+      <label><input type="radio" name="l2_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l2_i">Not at all important</label>
+      <label><input type="radio" name="l2_i">Slightly important</label>
+      <label><input type="radio" name="l2_i">Important</label>
+      <label><input type="radio" name="l2_i">Fairly important</label>
+      <label><input type="radio" name="l2_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <!-- 8.QUESTION END -->
+  <button class="nav-btn" onclick="showDomain(6)">Next Level</button>
+</div>
+<!-- LEVEL 6 END -->
+
+<!-- ================================================================= -->
+<!-- LEVEL 7 START -->
+<div class="domain hidden">
+  <div class="question">
+    <b>Level 7 – Operate & Maintain</b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l7_f">1</label>
+      <label><input type="radio" name="l7_f">2</label>
+      <label><input type="radio" name="l7_f">3</label>
+      <label><input type="radio" name="l7_f">4</label>
+      <label><input type="radio" name="l7_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l7_p">1</label>
+      <label><input type="radio" name="l7_p">2</label>
+      <label><input type="radio" name="l7_p">3</label>
+      <label><input type="radio" name="l7_p">4</label>
+      <label><input type="radio" name="l7_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l7_i">Not at all important</label>
+      <label><input type="radio" name="l7_i">Slightly important</label>
+      <label><input type="radio" name="l7_i">Important</label>
+      <label><input type="radio" name="l7_i">Fairly important</label>
+      <label><input type="radio" name="l7_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <button class="nav-btn" onclick="showDomain(7)">Next Level</button>
+</div>
+<!-- LEVEL 7 END -->
+
+<!-- ================================================================= -->
+<!-- LEVEL 8 START -->
+<div class="domain hidden">
+  <div class="question">
+    <b>Level 8 – Decommissioning</b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l8_f">1</label>
+      <label><input type="radio" name="l8_f">2</label>
+      <label><input type="radio" name="l8_f">3</label>
+      <label><input type="radio" name="l8_f">4</label>
+      <label><input type="radio" name="l8_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l8_p">1</label>
+      <label><input type="radio" name="l8_p">2</label>
+      <label><input type="radio" name="l8_p">3</label>
+      <label><input type="radio" name="l8_p">4</label>
+      <label><input type="radio" name="l8_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l8_i">Not at all important</label>
+      <label><input type="radio" name="l8_i">Slightly important</label>
+      <label><input type="radio" name="l8_i">Important</label>
+      <label><input type="radio" name="l8_i">Fairly important</label>
+      <label><input type="radio" name="l8_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <button class="nav-btn" onclick="showDomain(8)">Next Level</button>
+</div>
+<!-- LEVEL 8 END -->
+
+<!-- ================================================================= -->
+<!-- LEVEL 9 START -->
+<div class="domain hidden">
+  <div class="question">
+    <b>Level 9 – Digital & Data Enablement</b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l9_f">1</label>
+      <label><input type="radio" name="l9_f">2</label>
+      <label><input type="radio" name="l9_f">3</label>
+      <label><input type="radio" name="l9_f">4</label>
+      <label><input type="radio" name="l9_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l9_p">1</label>
+      <label><input type="radio" name="l9_p">2</label>
+      <label><input type="radio" name="l9_p">3</label>
+      <label><input type="radio" name="l9_p">4</label>
+      <label><input type="radio" name="l9_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l9_i">Not at all important</label>
+      <label><input type="radio" name="l9_i">Slightly important</label>
+      <label><input type="radio" name="l9_i">Important</label>
+      <label><input type="radio" name="l9_i">Fairly important</label>
+      <label><input type="radio" name="l9_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <button class="nav-btn" onclick="showDomain(9)">Next Level</button>
+</div>
+<!-- LEVEL 9 END -->
+
+<!-- ================================================================= -->
+<!-- LEVEL 10 START -->
+<div class="domain hidden">
+  <div class="question">
+    <b>Level 10 – Talent & Capability</b>
+
+    <div class="row"><div class="label future">Future target</div><div class="options">
+      <label><input type="radio" name="l10_f">1</label>
+      <label><input type="radio" name="l10_f">2</label>
+      <label><input type="radio" name="l10_f">3</label>
+      <label><input type="radio" name="l10_f">4</label>
+      <label><input type="radio" name="l10_f">5</label></div></div>
+
+    <div class="row"><div class="label present">Present state</div><div class="options">
+      <label><input type="radio" name="l10_p">1</label>
+      <label><input type="radio" name="l10_p">2</label>
+      <label><input type="radio" name="l10_p">3</label>
+      <label><input type="radio" name="l10_p">4</label>
+      <label><input type="radio" name="l10_p">5</label></div></div>
+
+    <div class="row"><div class="label importance">Importance</div><div class="options vertical">
+      <label><input type="radio" name="l10_i">Not at all important</label>
+      <label><input type="radio" name="l10_i">Slightly important</label>
+      <label><input type="radio" name="l10_i">Important</label>
+      <label><input type="radio" name="l10_i">Fairly important</label>
+      <label><input type="radio" name="l10_i">Very important</label></div></div>
+
+    <textarea placeholder="Add Your Comments (Optional)"></textarea>
+  </div>
+  <button class="nav-btn" onclick="submitAssessment()">Submit Assessment</button>
+</div>
+<!-- LEVEL 10 END -->
+
+</div>
+
+<!-- ================= RESULTS ================= -->
+<div id="results" class="hidden" style="padding:40px;">
+  <h2 style="text-align:center;color:#f0c64a;">Assessment Results</h2>
+  <canvas id="radarChart" width="400" height="400"></canvas>
+</div>
+
+<script>
+const domains = document.querySelectorAll(".domain");
+const tabs = document.querySelectorAll(".tab");
+
+function showDomain(i) {
+  domains.forEach(d => d.classList.add("hidden"));
+  tabs.forEach(t => t.classList.remove("active"));
+  domains[i].classList.remove("hidden");
+  tabs[i].classList.add("active");
+}
+
+function submitAssessment() {
+  document.getElementById("assessment").classList.add("hidden");
+  document.getElementById("results").classList.remove("hidden");
+
+  new Chart(document.getElementById("radarChart"), {
+    type: "radar",
+    data: {
+      labels: [
+        "Strategic Planning","Planning & Portfolio","Feasibility",
+        "Engineering","Construction","Handover",
+        "Operate","Decommission","Digital","Talent"
+      ],
+      datasets: [{
+        data: [3,3,3,3,3,3,3,3,3,3],
+        borderColor: "#f0c64a",
+        backgroundColor: "rgba(240,198,74,0.3)"
+      }]
+    },
+    options: { scales: { r: { min: 0, max: 5 } } }
+  });
+}
+</script>
+
+</body>
+</html>
